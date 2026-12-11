@@ -1,5 +1,5 @@
 # $Id$
-# Copyright 2014 core.io
+# Copyright 2026 core.io
 # vim: noai:ts=4:sw=4
 
 LOCALCONF		= /opt/local/etc/exim/configure.local
@@ -30,7 +30,7 @@ spamd_address		= 127.0.0.1 11333 variant=rspamd
 #>> submission from a local MUA or script
 #>> messages from these hosts will get fixups
 #>> !warning: these hosts do not have to authenticate!
-hostlist submission_hosts = <; 127.0.0.1;:1
+hostlist submission_hosts = <; 127.0.0.1; ::1
 
 # special handling for rfc 2142 usernames and for root
 localpartlist rfc2142_localparts = postmaster :  abuse : noc : security : root
